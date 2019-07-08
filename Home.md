@@ -33,15 +33,15 @@ fi
 
 i=0
 
-appNameList=("博讯娱乐" "LV娱乐")
-bundleIdList=("com.bxyl.csy.gzc" "com.lv.csy.gzc")
+appNameList=("appName1" "appName2")
+bundleIdList=("com.app1" "com.app2")
 signingUUIDList=("35111c89-4f63-4363-a7fa-59b6b411c01a" "d1870196-3fbd-4d5e-a784-9b3cbda2656b")
-provisioningProfileList=("bxylCsyGzc" "lvCsyGzc")
+provisioningProfileList=("app" "app")
 appiconList=("/Users/ios/Desktop/SS/2019-6-3/appiconbx" "/Users/ios/Desktop/SS/2019-6-3/appicon")
 resourceList=("/Users/ios/Desktop/Project/AutoBuild/BX/OtherAppResource" "/Users/ios/Desktop/Project/AutoBuild/LV/OtherAppResource")
 
 
-teamID="VT946K9MJ8"
+teamID="V946L98J8T"
 
 #证书名称
 provisioningProfiles=${provisioningProfileList[$i]}
@@ -77,7 +77,7 @@ resource_path=${resourceList[$i]}
 project_resource_path="/Classes/OtherAppResource"
 
 
-#bundleId="com.bxyl.csy.gzc"
+#bundleId="com.app"
 #
 #appName="博讯娱乐"
 ##配置打包方式Release或者Debug
